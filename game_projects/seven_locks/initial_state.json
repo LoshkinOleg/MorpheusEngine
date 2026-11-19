@@ -1,0 +1,49 @@
+{
+  "player": {
+    "type": "lockrunner",
+    "fields": {
+      "health": 10,
+      "conditions": [],
+      "location": "lowpool harbour",
+      "inventory": { "boat_hook": 1, "lamp": 1 },
+      "coin": 12,
+      "debt": 180,
+      "haggle": 2,
+      "nerve": 1,
+      "craft": 3,
+      "sneak": 1
+    }
+  },
+  "heron": {
+    "type": "boat",
+    "fields": { "hull": 10, "cargo": {}, "papers": ["canal licence"], "location": "lowpool harbour" }
+  },
+  "standing": {
+    "type": "standing",
+    "fields": { "millers": 0, "glasswrights": 0, "wardens": 0, "quiet_hand": 0, "bargefolk": 1 }
+  },
+  "world": {
+    "type": "world",
+    "fields": { "day": 1, "time_of_day": "morning" }
+  },
+  "kell": {
+    "type": "npc",
+    "fields": { "role": "moneylender", "disposition": "neutral", "location": "tallow lock", "conditions": [] }
+  },
+  "mags": {
+    "type": "npc",
+    "fields": { "role": "keeper of Saltgate Lock", "disposition": "friendly", "location": "saltgate lock", "conditions": [] }
+  },
+  "vane": {
+    "type": "npc",
+    "fields": { "role": "captain of the Lock Wardens", "disposition": "neutral", "location": "warden's lock", "conditions": [] }
+  },
+  "sefa": {
+    "type": "npc",
+    "fields": { "role": "rival lockrunner", "disposition": "wary", "location": "lowpool harbour", "conditions": [] }
+  },
+  "benno": {
+    "type": "npc",
+    "fields": { "role": "keeper of Tallow Lock", "disposition": "neutral", "location": "tallow lock", "conditions": [] }
+  }
+}

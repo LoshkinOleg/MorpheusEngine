@@ -1,0 +1,40 @@
+{
+  "player": {
+    "type": "investigator",
+    "fields": {
+      "composure": 10,
+      "conditions": [],
+      "location": "great dome",
+      "inventory": { "notebook": 1, "pencil": 1, "lantern": 1 },
+      "clues": [],
+      "insight": 2,
+      "nerve": 1,
+      "charm": 1,
+      "stealth": 0
+    }
+  },
+  "world": {
+    "type": "world",
+    "fields": { "day": 1, "time_of_day": "dawn", "days_until_funicular": 3, "alarm": 0 }
+  },
+  "fenwick": {
+    "type": "suspect",
+    "fields": { "role": "patron", "disposition": "cooperative", "trust": 2, "location": "great dome", "conditions": [] }
+  },
+  "marrow": {
+    "type": "suspect",
+    "fields": { "role": "deputy astronomer", "disposition": "guarded", "trust": 0, "location": "computing room", "conditions": [] }
+  },
+  "crane": {
+    "type": "suspect",
+    "fields": { "role": "mechanic", "disposition": "neutral", "trust": 1, "location": "engine house", "conditions": [] }
+  },
+  "quill": {
+    "type": "suspect",
+    "fields": { "role": "housekeeper", "disposition": "guarded", "trust": 1, "location": "great dome", "conditions": [] }
+  },
+  "pell": {
+    "type": "suspect",
+    "fields": { "role": "computer", "disposition": "neutral", "trust": 1, "location": "library", "conditions": ["grieving"] }
+  }
+}

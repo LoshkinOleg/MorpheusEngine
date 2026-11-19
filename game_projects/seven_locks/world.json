@@ -1,0 +1,13 @@
+{
+  "id": "seven_locks",
+  "title": "Seven Locks",
+  "dice": "1d12+stat",
+  "check_entity": "player",
+  "stats": ["haggle", "nerve", "craft", "sneak"],
+  "difficulties": { "easy": 5, "fair": 8, "hard": 11, "heroic": 14 },
+  "memory_mode": "assisted",
+  "scene": {
+    "paths": ["player.location", "heron.location"],
+    "present_at": "player.location"
+  }
+}

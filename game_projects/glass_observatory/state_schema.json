@@ -1,0 +1,43 @@
+{
+  "entity_types": {
+    "investigator": {
+      "fields": {
+        "composure": { "type": "int", "min": 0, "max": 10, "default": 10 },
+        "conditions": { "type": "list" },
+        "location": { "type": "string" },
+        "inventory": { "type": "counter" },
+        "clues": { "type": "list" },
+        "insight": { "type": "int", "min": 0, "max": 3 },
+        "nerve": { "type": "int", "min": 0, "max": 3 },
+        "charm": { "type": "int", "min": 0, "max": 3 },
+        "stealth": { "type": "int", "min": 0, "max": 3 }
+      }
+    },
+    "suspect": {
+      "fields": {
+        "role": { "type": "string" },
+        "disposition": { "type": "enum", "values": ["hostile", "guarded", "neutral", "cooperative", "confiding"] },
+        "trust": { "type": "int", "min": 0, "max": 5 },
+        "location": { "type": "string" },
+        "conditions": { "type": "list" }
+      }
+    },
+    "world": {
+      "fields": {
+        "day": { "type": "int", "min": 1, "max": 10 },
+        "time_of_day": { "type": "enum", "values": ["dawn", "morning", "noon", "afternoon", "evening", "night"] },
+        "days_until_funicular": { "type": "int", "min": 0, "max": 3 },
+        "alarm": { "type": "int", "min": 0, "max": 5, "default": 0 }
+      }
+    },
+    "npc": {
+      "creatable": true,
+      "fields": {
+        "role": { "type": "string" },
+        "disposition": { "type": "enum", "values": ["hostile", "guarded", "neutral", "cooperative", "confiding"] },
+        "location": { "type": "string" },
+        "conditions": { "type": "list" }
+      }
+    }
+  }
+}

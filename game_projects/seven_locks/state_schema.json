@@ -1,0 +1,50 @@
+{
+  "entity_types": {
+    "lockrunner": {
+      "fields": {
+        "health": { "type": "int", "min": 0, "max": 10, "default": 10 },
+        "conditions": { "type": "list" },
+        "location": { "type": "string" },
+        "inventory": { "type": "counter" },
+        "coin": { "type": "int", "min": 0, "max": 1000 },
+        "debt": { "type": "int", "min": 0, "max": 500 },
+        "haggle": { "type": "int", "min": 0, "max": 5 },
+        "nerve": { "type": "int", "min": 0, "max": 5 },
+        "craft": { "type": "int", "min": 0, "max": 5 },
+        "sneak": { "type": "int", "min": 0, "max": 5 }
+      }
+    },
+    "boat": {
+      "fields": {
+        "hull": { "type": "int", "min": 0, "max": 10, "default": 10 },
+        "cargo": { "type": "counter" },
+        "papers": { "type": "list" },
+        "location": { "type": "string" }
+      }
+    },
+    "standing": {
+      "fields": {
+        "millers": { "type": "int", "min": -3, "max": 3, "default": 0 },
+        "glasswrights": { "type": "int", "min": -3, "max": 3, "default": 0 },
+        "wardens": { "type": "int", "min": -3, "max": 3, "default": 0 },
+        "quiet_hand": { "type": "int", "min": -3, "max": 3, "default": 0 },
+        "bargefolk": { "type": "int", "min": -3, "max": 3, "default": 0 }
+      }
+    },
+    "world": {
+      "fields": {
+        "day": { "type": "int", "min": 1, "max": 30 },
+        "time_of_day": { "type": "enum", "values": ["dawn", "morning", "afternoon", "evening", "night"] }
+      }
+    },
+    "npc": {
+      "creatable": true,
+      "fields": {
+        "role": { "type": "string" },
+        "disposition": { "type": "enum", "values": ["hostile", "wary", "neutral", "friendly", "loyal"] },
+        "location": { "type": "string" },
+        "conditions": { "type": "list" }
+      }
+    }
+  }
+}

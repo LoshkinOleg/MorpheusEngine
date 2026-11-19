@@ -1,0 +1,13 @@
+{
+  "id": "glass_observatory",
+  "title": "The Glass Observatory",
+  "dice": "2d6+stat",
+  "check_entity": "player",
+  "stats": ["insight", "nerve", "charm", "stealth"],
+  "difficulties": { "routine": 7, "tricky": 9, "hard": 11, "desperate": 13 },
+  "memory_mode": "engine",
+  "scene": {
+    "paths": ["player.location"],
+    "present_at": "player.location"
+  }
+}
